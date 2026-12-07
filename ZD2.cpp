@@ -1,6 +1,9 @@
 ﻿#include <iostream>
+#include <locale>
 
 int main() {
+    setlocale(LC_ALL, "Russian");
+    
     int b, n;
     std::cout << "Введите бюджет" << std::endl;
     std::cin >> b;
