@@ -1,7 +1,9 @@
 ﻿#include <iostream>
-#include <string>
+#include <locale>
 
 int main() {
+    setlocale(LC_ALL, "Russian");
+
     int n;
     std::cout << "Введите количество: " << std::endl;
     std::cin >> n;
